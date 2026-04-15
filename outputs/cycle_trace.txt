@@ -1,0 +1,459 @@
+Cycle 1
+  PC: 65536
+  Instruction: 00100000000000010000000000000000
+  Decoded as: addi
+  Control: 0101000000
+  Registers before: [0, 0, 0, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 0, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 2
+  PC: 65540
+  Instruction: 00100000000000100000000000000101
+  Decoded as: addi
+  Control: 0101000001
+  Registers before: [0, 0, 0, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 3
+  PC: 65544
+  Instruction: 00100000000000110000000000000000
+  Decoded as: addi
+  Control: 0101000000
+  Registers before: [0, 0, 5, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 4
+  PC: 65548
+  Instruction: 00100000000001100000000000000000
+  Decoded as: addi
+  Control: 0101000001
+  Registers before: [0, 0, 5, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 5
+  PC: 65552
+  Instruction: 00010000010000110000000000000111
+  Decoded as: beq
+  Control: X0X0001011
+  Registers before: [0, 0, 5, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: branch not taken
+
+Cycle 6
+  PC: 65556
+  Instruction: 00000000011000110010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 7
+  PC: 65560
+  Instruction: 00000000100001000010000000100000
+  Decoded as: add
+  Control: 1XX1000101
+  Registers before: [0, 0, 5, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 8
+  PC: 65564
+  Instruction: 00000000001001000010000000100000
+  Decoded as: add
+  Control: 1XX1000101
+  Registers before: [0, 0, 5, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 0, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 9
+  PC: 65568
+  Instruction: 10001100100001010000000000000000
+  Decoded as: lw
+  Control: 0111100001
+  Registers before: [0, 0, 5, 0, 0, 0, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 1, 0, 0]
+  Memory: read mem[0] -> r5=1
+  Note: sequential execution
+
+Cycle 10
+  PC: 65572
+  Instruction: 00000000110001010011000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 0, 0, 1, 0, 0]
+  Registers after: [0, 0, 5, 0, 0, 1, 1, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 11
+  PC: 65576
+  Instruction: 00100000011000110000000000000001
+  Decoded as: addi
+  Control: 0101000000
+  Registers before: [0, 0, 5, 0, 0, 1, 1, 0]
+  Registers after: [0, 0, 5, 1, 0, 1, 1, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 12
+  PC: 65580
+  Instruction: 00010000000000001111111111111000
+  Decoded as: beq
+  Control: X0X0001010
+  Registers before: [0, 0, 5, 1, 0, 1, 1, 0]
+  Registers after: [0, 0, 5, 1, 0, 1, 1, 0]
+  Memory: none
+  Note: branch taken to 65552
+
+Cycle 13
+  PC: 65552
+  Instruction: 00010000010000110000000000000111
+  Decoded as: beq
+  Control: X0X0001011
+  Registers before: [0, 0, 5, 1, 0, 1, 1, 0]
+  Registers after: [0, 0, 5, 1, 0, 1, 1, 0]
+  Memory: none
+  Note: branch not taken
+
+Cycle 14
+  PC: 65556
+  Instruction: 00000000011000110010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 1, 0, 1, 1, 0]
+  Registers after: [0, 0, 5, 1, 2, 1, 1, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 15
+  PC: 65560
+  Instruction: 00000000100001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 1, 2, 1, 1, 0]
+  Registers after: [0, 0, 5, 1, 4, 1, 1, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 16
+  PC: 65564
+  Instruction: 00000000001001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 1, 4, 1, 1, 0]
+  Registers after: [0, 0, 5, 1, 4, 1, 1, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 17
+  PC: 65568
+  Instruction: 10001100100001010000000000000000
+  Decoded as: lw
+  Control: 0111100000
+  Registers before: [0, 0, 5, 1, 4, 1, 1, 0]
+  Registers after: [0, 0, 5, 1, 4, 3, 1, 0]
+  Memory: read mem[4] -> r5=3
+  Note: sequential execution
+
+Cycle 18
+  PC: 65572
+  Instruction: 00000000110001010011000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 1, 4, 3, 1, 0]
+  Registers after: [0, 0, 5, 1, 4, 3, 4, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 19
+  PC: 65576
+  Instruction: 00100000011000110000000000000001
+  Decoded as: addi
+  Control: 0101000000
+  Registers before: [0, 0, 5, 1, 4, 3, 4, 0]
+  Registers after: [0, 0, 5, 2, 4, 3, 4, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 20
+  PC: 65580
+  Instruction: 00010000000000001111111111111000
+  Decoded as: beq
+  Control: X0X0001010
+  Registers before: [0, 0, 5, 2, 4, 3, 4, 0]
+  Registers after: [0, 0, 5, 2, 4, 3, 4, 0]
+  Memory: none
+  Note: branch taken to 65552
+
+Cycle 21
+  PC: 65552
+  Instruction: 00010000010000110000000000000111
+  Decoded as: beq
+  Control: X0X0001011
+  Registers before: [0, 0, 5, 2, 4, 3, 4, 0]
+  Registers after: [0, 0, 5, 2, 4, 3, 4, 0]
+  Memory: none
+  Note: branch not taken
+
+Cycle 22
+  PC: 65556
+  Instruction: 00000000011000110010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 2, 4, 3, 4, 0]
+  Registers after: [0, 0, 5, 2, 4, 3, 4, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 23
+  PC: 65560
+  Instruction: 00000000100001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 2, 4, 3, 4, 0]
+  Registers after: [0, 0, 5, 2, 8, 3, 4, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 24
+  PC: 65564
+  Instruction: 00000000001001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 2, 8, 3, 4, 0]
+  Registers after: [0, 0, 5, 2, 8, 3, 4, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 25
+  PC: 65568
+  Instruction: 10001100100001010000000000000000
+  Decoded as: lw
+  Control: 0111100000
+  Registers before: [0, 0, 5, 2, 8, 3, 4, 0]
+  Registers after: [0, 0, 5, 2, 8, -4, 4, 0]
+  Memory: read mem[8] -> r5=-4
+  Note: sequential execution
+
+Cycle 26
+  PC: 65572
+  Instruction: 00000000110001010011000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 2, 8, -4, 4, 0]
+  Registers after: [0, 0, 5, 2, 8, -4, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 27
+  PC: 65576
+  Instruction: 00100000011000110000000000000001
+  Decoded as: addi
+  Control: 0101000001
+  Registers before: [0, 0, 5, 2, 8, -4, 0, 0]
+  Registers after: [0, 0, 5, 3, 8, -4, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 28
+  PC: 65580
+  Instruction: 00010000000000001111111111111000
+  Decoded as: beq
+  Control: X0X0001010
+  Registers before: [0, 0, 5, 3, 8, -4, 0, 0]
+  Registers after: [0, 0, 5, 3, 8, -4, 0, 0]
+  Memory: none
+  Note: branch taken to 65552
+
+Cycle 29
+  PC: 65552
+  Instruction: 00010000010000110000000000000111
+  Decoded as: beq
+  Control: X0X0001011
+  Registers before: [0, 0, 5, 3, 8, -4, 0, 0]
+  Registers after: [0, 0, 5, 3, 8, -4, 0, 0]
+  Memory: none
+  Note: branch not taken
+
+Cycle 30
+  PC: 65556
+  Instruction: 00000000011000110010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 3, 8, -4, 0, 0]
+  Registers after: [0, 0, 5, 3, 6, -4, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 31
+  PC: 65560
+  Instruction: 00000000100001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 3, 6, -4, 0, 0]
+  Registers after: [0, 0, 5, 3, 12, -4, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 32
+  PC: 65564
+  Instruction: 00000000001001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 3, 12, -4, 0, 0]
+  Registers after: [0, 0, 5, 3, 12, -4, 0, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 33
+  PC: 65568
+  Instruction: 10001100100001010000000000000000
+  Decoded as: lw
+  Control: 0111100000
+  Registers before: [0, 0, 5, 3, 12, -4, 0, 0]
+  Registers after: [0, 0, 5, 3, 12, 5, 0, 0]
+  Memory: read mem[12] -> r5=5
+  Note: sequential execution
+
+Cycle 34
+  PC: 65572
+  Instruction: 00000000110001010011000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 3, 12, 5, 0, 0]
+  Registers after: [0, 0, 5, 3, 12, 5, 5, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 35
+  PC: 65576
+  Instruction: 00100000011000110000000000000001
+  Decoded as: addi
+  Control: 0101000000
+  Registers before: [0, 0, 5, 3, 12, 5, 5, 0]
+  Registers after: [0, 0, 5, 4, 12, 5, 5, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 36
+  PC: 65580
+  Instruction: 00010000000000001111111111111000
+  Decoded as: beq
+  Control: X0X0001010
+  Registers before: [0, 0, 5, 4, 12, 5, 5, 0]
+  Registers after: [0, 0, 5, 4, 12, 5, 5, 0]
+  Memory: none
+  Note: branch taken to 65552
+
+Cycle 37
+  PC: 65552
+  Instruction: 00010000010000110000000000000111
+  Decoded as: beq
+  Control: X0X0001011
+  Registers before: [0, 0, 5, 4, 12, 5, 5, 0]
+  Registers after: [0, 0, 5, 4, 12, 5, 5, 0]
+  Memory: none
+  Note: branch not taken
+
+Cycle 38
+  PC: 65556
+  Instruction: 00000000011000110010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 4, 12, 5, 5, 0]
+  Registers after: [0, 0, 5, 4, 8, 5, 5, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 39
+  PC: 65560
+  Instruction: 00000000100001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 4, 8, 5, 5, 0]
+  Registers after: [0, 0, 5, 4, 16, 5, 5, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 40
+  PC: 65564
+  Instruction: 00000000001001000010000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 4, 16, 5, 5, 0]
+  Registers after: [0, 0, 5, 4, 16, 5, 5, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 41
+  PC: 65568
+  Instruction: 10001100100001010000000000000000
+  Decoded as: lw
+  Control: 0111100000
+  Registers before: [0, 0, 5, 4, 16, 5, 5, 0]
+  Registers after: [0, 0, 5, 4, 16, 3, 5, 0]
+  Memory: read mem[16] -> r5=3
+  Note: sequential execution
+
+Cycle 42
+  PC: 65572
+  Instruction: 00000000110001010011000000100000
+  Decoded as: add
+  Control: 1XX1000100
+  Registers before: [0, 0, 5, 4, 16, 3, 5, 0]
+  Registers after: [0, 0, 5, 4, 16, 3, 8, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 43
+  PC: 65576
+  Instruction: 00100000011000110000000000000001
+  Decoded as: addi
+  Control: 0101000000
+  Registers before: [0, 0, 5, 4, 16, 3, 8, 0]
+  Registers after: [0, 0, 5, 5, 16, 3, 8, 0]
+  Memory: none
+  Note: sequential execution
+
+Cycle 44
+  PC: 65580
+  Instruction: 00010000000000001111111111111000
+  Decoded as: beq
+  Control: X0X0001010
+  Registers before: [0, 0, 5, 5, 16, 3, 8, 0]
+  Registers after: [0, 0, 5, 5, 16, 3, 8, 0]
+  Memory: none
+  Note: branch taken to 65552
+
+Cycle 45
+  PC: 65552
+  Instruction: 00010000010000110000000000000111
+  Decoded as: beq
+  Control: X0X0001011
+  Registers before: [0, 0, 5, 5, 16, 3, 8, 0]
+  Registers after: [0, 0, 5, 5, 16, 3, 8, 0]
+  Memory: none
+  Note: branch taken to 65584
+
+Cycle 46
+  PC: 65584
+  Instruction: 10101100001001100000000000101000
+  Decoded as: sw
+  Control: X1X0010001
+  Registers before: [0, 0, 5, 5, 16, 3, 8, 0]
+  Registers after: [0, 0, 5, 5, 16, 3, 8, 0]
+  Memory: write r6=8 -> mem[40]
+  Note: sequential execution
